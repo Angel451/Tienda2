@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechCatalog | Innovación Extrema</title>
+    <link rel="stylesheet" href="categoria.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">TECH<span>HUB</span></div>
+            <div class="search-bar">
+                <input type="text" id="searchInput" placeholder="Buscar dispositivo...">
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="filter-container">
+            <button class="filter-btn active" data-category="all">Todos</button>
+            <button class="filter-btn" data-category="phone">Smartphones</button>
+            <button class="filter-btn" data-category="laptop">Laptops</button>
+            <button class="filter-btn" data-category="audio">Audio</button>
+        </section>
+
+        <section class="catalog-grid" id="catalog">
+            <div class="product-card" data-category="phone">
+                <div class="badge">Nuevo</div>
+                <img src="https://via.placeholder.com/200" alt="Phone">
+                <h3>Titan Phone Pro</h3>
+                <p class="price">$1,200</p>
+                <button class="view-btn">Ver Detalles</button>
+            </div>
+
+            <div class="product-card" data-category="laptop">
+                <img src="https://via.placeholder.com/200" alt="Laptop">
+                <h3>Nebula Book 14</h3>
+                <p class="price">$1,500</p>
+                <button class="view-btn">Ver Detalles</button>
+            </div>
+
+            <div class="product-card" data-category="audio">
+                <img src="https://via.placeholder.com/200" alt="Audio">
+                <h3>Sonic Blast G2</h3>
+                <p class="price">$250</p>
+                <button class="view-btn">Ver Detalles</button>
+            </div>
+        </section>
+    </main>
+
+<div id="productModal" class="modal">
+    <div class="modal-content">
+        <span class="close-modal">&times;</span>
+        <div class="modal-body">
+            <div class="modal-img-container">
+                <img id="modalImg" src="" alt="Producto">
+            </div>
+            <div class="modal-info">
+                <h2 id="modalTitle">Nombre del Producto</h2>
+                <p id="modalPrice" class="modal-price"></p>
+                <div class="specs">
+                    <h3>Especificaciones Técnicas:</h3>
+                    <ul id="modalSpecs">
+                        </ul>
+                </div>
+                <button class="btn-buy-now">Proceder al Pago</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+    <script src="categoria.js"></script>
+</body>
+</html>
